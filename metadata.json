@@ -1,0 +1,6 @@
+{
+  "name": "Residential APN Public School",
+  "description": "Premium responsive school website for Residential APN Public School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
